@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+._*
+
+# editors
+.vscode/
+.idea/
+*.swp
+
+# node, if anything ever gets added
+node_modules/
+npm-debug.log*
+
+# local scratch — exported archives, run logs, handle-specific variants
+*.local.js
+/archive/
+/tmp/
